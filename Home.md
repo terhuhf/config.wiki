@@ -13,4 +13,4 @@ py import sys; print(sys.version)
 # 2.7.10 (v2.7.10:15c95b7d81dc, May 23 2015, 09:33:12)
 # [GCC 4.2.1 (Apple Inc. build 5666) (dot 3)]
 ```
-System python version is 2.7.10, but python installed with brew is 2.7.13, so YCM cannot find the correct .so file. After installing python of version 2.7.10, the problem was solved.
+System python version is 2.7.10, but python installed with brew is 2.7.13, so YCM cannot find the correct .so file. Installing python of version 2.7.10 solved the problem.
